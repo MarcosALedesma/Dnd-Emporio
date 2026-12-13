@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Emporio del Aventurero</title>
+<meta name="claude:search" content="Tienda de objetos de D&D 5e en español, con barra lateral de filtros y panel de detalle. Permite buscar, filtrar por rareza, categoría, clase y sintonización, ver precios y armar una mochila de compras.">
+<meta name="description" content="Objetos de D&D 5e ordenados por rareza, con sintonización, precios y mochila de compras.">
+<meta name="theme-color" content="#111514">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar a los objetos</a>
+
+<div class="barra-movil">
+  <button type="button" class="btn" id="abrir-filtros" aria-controls="lateral" aria-expanded="false"><svg class="ui" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M6 12h12M10 18h4"/></svg>Filtros</button>
+  <span class="marca-chica">El Emporio</span>
+  <button type="button" class="btn" data-mochila><svg class="ic" aria-hidden="true"><use href="#i-mochila"/></svg><span data-cuenta>0</span><span class="sr">objetos en la mochila</span></button>
+</div>
+
+<div class="app">
+  <aside id="lateral" aria-label="Filtros">
+    <div class="marca">
+      <svg class="ic" aria-hidden="true"><use href="#i-mochila"/></svg>
+      <h1>El Emporio del Aventurero</h1>
+      <button type="button" class="btn cerrar-lateral" id="cerrar-filtros" aria-label="Cerrar filtros"><svg class="ui" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="lateral-scroll">
+      <label class="sr" for="q">Buscar objeto por nombre en español o inglés</label>
+      <input type="search" id="q" name="buscar" autocomplete="off" spellcheck="false" placeholder="Buscar: espada, cloak…">
+
+      <h2>Rareza</h2>
+      <div class="filas" id="rarezas"></div>
+
+      <h2>Categoría</h2>
+      <div class="filas" id="cats"></div>
+
+      <h2>Cómo conseguirlo</h2>
+      <div class="filas" id="vias"></div>
+
+      <h2>Libro o expansión</h2>
+      <div class="filas" id="libros"></div>
+      <details class="extra"><summary id="faltan-titulo">Sin cargar todavía</summary><p id="faltan"></p></details>
+
+      <h2>Opciones</h2>
+      <label>Sintonización<select id="att" name="sintonizacion"><option value="">Todos</option><option value="si">La requieren</option><option value="no">No la requieren</option></select></label>
+      <label>Orden<select id="orden" name="orden"><option value="asc">De mundano a artefacto</option><option value="desc">De artefacto a mundano</option></select></label>
+      <label>Dentro de cada rareza<select id="dentro" name="dentro"><option value="nombre">Por nombre</option><option value="precio">Por precio</option></select></label>
+      <button type="button" class="btn ancho" id="limpiar">Limpiar filtros</button>
+
+      <details class="extra">
+        <summary>Cargar tus items</summary>
+        <p>Un archivo JSON con tus items. Se guarda solo en este navegador.</p>
+        <input type="file" id="archivo" name="archivo" accept=".json,application/json" aria-label="Archivo JSON de items">
+        <button type="button" class="btn ancho" id="borrar">Quitar lo cargado</button>
+        <p id="aviso" role="status"></p>
+      </details>
+
+      <p class="creditos">Contenido y traducción del SRD 5.1 de Wizards of the Coast LLC (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), con el texto en español recopilado en <a href="https://github.com/CarlosEmerito/latabernadeeme">La Taberna de Eme</a> (CC BY 4.0). Iconos de <a href="https://game-icons.net">game-icons.net</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). Proyecto de fans, sin relación con Wizards.</p>
+    </div>
+    <button type="button" class="btn principal mochila-fija" data-mochila><svg class="ic" aria-hidden="true"><use href="#i-mochila"/></svg><span>Mochila (<span data-cuenta>0</span>)</span><span class="total" id="total-mini"></span></button>
+  </aside>
+
+  <main id="contenido" tabindex="-1">
+    <header class="cabecera">
+      <h2 id="titulo" tabindex="-1">Todos los objetos</h2>
+      <p id="total" aria-live="polite"></p>
+    </header>
+    <section class="por-clase" aria-labelledby="clases-titulo">
+      <h3 id="clases-titulo">Clases</h3>
+      <div class="clases" id="clases"></div>
+      <div id="modo-clase" hidden>
+        <div class="segmento" role="group" aria-label="Qué mostrar de la clase">
+          <button type="button" data-modo="todo" aria-pressed="true">Sus armas, armaduras y exclusivos</button>
+          <button type="button" data-modo="excl" aria-pressed="false">Solo exclusivos</button>
+        </div>
+        <p id="modo-nota"></p>
+      </div>
+    </section>
+    <div id="activos"></div>
+    <div id="lista"></div>
+    <div id="vacio" hidden><p>No hay objetos con esos filtros.</p><button type="button" class="btn" data-limpiar>Limpiar filtros</button></div>
+  </main>
+
+  <aside id="panel" aria-labelledby="panel-titulo" hidden></aside>
+</div>
+<div id="velo" hidden></div>
+
+<script src="iconos.js"></script>
+<script src="datos.js"></script>
+<script src="libros.js"></script>
+<script src="extras.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

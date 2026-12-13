@@ -1,0 +1,177 @@
+:root{
+  --bg:#111514;--lado:#161b1a;--card:#1b2220;--card2:#222b28;--line:#2c3733;--ink:#ece6d6;--dim:#a3ada6;--brass:#d6ad52;--sobre-brass:#1a1508;
+  --r:10px;--lado-w:288px;--panel-w:400px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:16px}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 "Alegreya Sans",system-ui,sans-serif;-webkit-tap-highlight-color:#d6ad5233}
+h1,h2,h3{text-wrap:balance;line-height:1.15}
+button,input,select{font:inherit;color:inherit}
+button,a,summary,select{touch-action:manipulation}
+a{color:var(--brass)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.saltar{position:fixed;left:8px;top:-80px;z-index:20;background:var(--brass);color:var(--sobre-brass);padding:10px 14px;border-radius:var(--r)}
+.saltar:focus{top:8px}
+svg.ic{width:1em;height:1em;fill:currentColor;flex:none}
+svg.ui{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;flex:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);cursor:pointer;font-weight:500;transition:border-color .15s,background-color .15s,transform .1s}
+.btn:hover{border-color:var(--brass);background:var(--card2)}
+.btn:active{transform:scale(.97)}
+.btn.principal{background:var(--brass);border-color:var(--brass);color:var(--sobre-brass);font-weight:700}
+.btn.principal:hover{background:#e6c06a}
+.btn.ancho{width:100%}
+.btn .ic{width:22px;height:22px}
+
+.app{display:grid;grid-template-columns:var(--lado-w) minmax(0,1fr);align-items:start}
+.app.con-panel{grid-template-columns:var(--lado-w) minmax(0,1fr) var(--panel-w)}
+
+#lateral{grid-column:1;position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;background:var(--lado);border-right:1px solid var(--line)}
+.marca{display:flex;align-items:center;gap:12px;padding:18px 18px 14px;border-bottom:1px solid var(--line)}
+.marca>.ic{width:36px;height:36px;color:var(--brass)}
+.marca h1{font:700 21px/1.1 "Alegreya SC",Georgia,serif;color:var(--brass);flex:1;min-width:0}
+.cerrar-lateral{display:none!important}
+.lateral-scroll{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px 18px 24px}
+#lateral h2{font-size:14px;font-weight:700;color:var(--dim);margin:20px 0 8px}
+input[type=search],select{width:100%;min-height:44px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 12px}
+select{background-color:var(--card);color:var(--ink)}
+#lateral label{display:block;font-size:14px;color:var(--dim);margin-bottom:8px}
+#lateral label select{display:block;margin-top:3px;font-size:16px}
+.filas{display:grid;gap:2px}
+.fila{display:flex;align-items:center;gap:10px;min-height:36px;padding:5px 8px;background:none;border:1px solid transparent;border-radius:8px;cursor:pointer;text-align:left}
+.fila:hover{background:var(--card)}
+.fila .ic{width:21px;height:21px;color:var(--brass)}
+.fila .punto{width:11px;height:11px;margin:0 5px;border-radius:50%;background:var(--c);flex:none}
+.fila .nombre{flex:1;min-width:0}
+.fila .n{color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
+.fila[aria-pressed=true]{background:var(--card2);border-color:var(--brass);font-weight:700}
+.por-clase{margin-top:14px}
+.por-clase h3{font-size:14px;color:var(--dim);margin-bottom:8px}
+.clases{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
+.clase{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px 5px;background:var(--card);border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:13px;transition:border-color .15s,transform .1s}
+.clase:hover{border-color:var(--brass)}
+.clase:active{transform:scale(.96)}
+.clase .ic{width:28px;height:28px;color:var(--brass)}
+.clase .n{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.clase[aria-pressed=true]{background:var(--brass);border-color:var(--brass);color:var(--sobre-brass);font-weight:700}
+.clase[aria-pressed=true] :is(.ic,.n){color:var(--sobre-brass)}
+#modo-clase{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:10px}
+.segmento{display:inline-flex;flex-wrap:wrap;gap:3px;padding:3px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.segmento button{min-height:36px;padding:4px 12px;background:none;border:0;border-radius:7px;cursor:pointer;font-size:14px}
+.segmento button[aria-pressed=true]{background:var(--card2);box-shadow:inset 0 0 0 1px var(--brass);font-weight:700}
+#modo-nota{font-size:14px;color:var(--dim)}
+.extra{margin-top:20px;border-top:1px solid var(--line);padding-top:8px;font-size:14px}
+.extra summary{cursor:pointer;min-height:36px;display:flex;align-items:center}
+.extra p{color:var(--dim);margin:4px 0 8px}
+.extra input{width:100%;margin-bottom:8px}
+.creditos{margin-top:18px;font-size:13px;color:var(--dim)}
+.mochila-fija{margin:12px 18px calc(12px + env(safe-area-inset-bottom,0px))}
+.mochila-fija .total{margin-left:auto;font-variant-numeric:tabular-nums}
+
+main{grid-column:2;min-width:0;padding:22px 26px 60px}
+main:focus{outline:none}
+.cabecera{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.cabecera h2{font:700 30px "Alegreya SC",Georgia,serif}
+#total{color:var(--dim);font-variant-numeric:tabular-nums}
+#lista h3{display:flex;align-items:center;gap:12px;margin:28px 0 12px;font:700 21px "Alegreya SC",Georgia,serif;color:var(--c)}
+#lista h3::after{content:"";flex:1;height:1px;background:var(--c);opacity:.45}
+#lista h3 small{order:2;font:400 14px "Alegreya Sans",sans-serif;color:var(--dim)}
+#lista h3::after{order:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:10px}
+.card{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px 12px;align-content:start;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);content-visibility:auto;contain-intrinsic-size:auto 132px;transition:transform .15s,border-color .15s,background-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--c);background:var(--card2)}
+.card.activa{border-color:var(--brass);background:var(--card2);box-shadow:0 0 0 1px var(--brass)}
+.tile{width:56px;height:56px;display:grid;place-items:center;border-radius:8px;color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent);border:1px solid color-mix(in srgb,var(--c) 55%,transparent)}
+.tile .ic{width:38px;height:38px}
+.card h4{font-size:17px;line-height:1.2;overflow-wrap:anywhere}
+.card h4 a{color:inherit;text-decoration:none}
+.card h4 a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.card h4 a:focus-visible{outline:none}
+.card h4 a:focus-visible::after{outline:2px solid var(--brass);outline-offset:2px}
+.tipo{color:var(--dim);font-size:14px}
+.marcas{display:flex;align-items:center;gap:5px;margin-top:3px;font-size:13px;color:var(--dim);min-height:20px}
+.marcas .ic{width:18px;height:18px;color:var(--brass)}
+.pie{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.precio{color:var(--brass);font-weight:700;font-variant-numeric:tabular-nums}
+.pie .btn{position:relative;min-height:36px;padding:4px 12px;font-size:14px}
+#vacio{text-align:center;color:var(--dim);padding:60px 0;display:grid;gap:12px;justify-items:center}
+
+#panel{grid-column:3;position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;background:var(--lado);border-left:1px solid var(--line);animation:entra .2s ease-out}
+@keyframes entra{from{transform:translateX(24px);opacity:0}}
+.panel-barra{display:flex;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.panel-barra .grupo{display:flex;gap:8px}
+.panel-barra .btn{min-width:44px;padding:8px 10px}
+.panel-cuerpo{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:22px 22px 30px;overflow-wrap:anywhere}
+.emblema{width:112px;height:112px;margin-bottom:16px;border-radius:18px}
+.emblema .ic{width:80px;height:80px}
+#panel h2{font:700 28px/1.12 "Alegreya SC",Georgia,serif}
+#panel h2:focus{outline:none}
+.sello{display:inline-block;margin-top:8px;padding:2px 12px;border:1px solid var(--c);border-radius:99px;color:var(--c);font-weight:700;font-size:14px}
+.datos{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:18px 0;padding:14px 0;border-block:1px solid var(--line)}
+.datos dt{color:var(--dim)}
+.datos dd{font-weight:500}
+.quien{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.quien span{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 8px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.quien .ic{width:22px;height:22px;color:var(--brass)}
+.desc p{margin-bottom:12px;max-width:65ch}
+.desc .tabla{overflow-x:auto;margin-bottom:14px}
+.desc table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;overflow-wrap:normal}
+.desc th,.desc td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.desc th{background:var(--card)}
+.panel-pie{padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:8px}
+.bolsa{list-style:none;margin-top:12px}
+.bolsa li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.bolsa li>span:first-child{flex:1;min-width:0}
+.bolsa .btn{min-width:36px;min-height:36px;padding:0}
+.bolsa em{font-style:normal;color:var(--brass);font-variant-numeric:tabular-nums;white-space:nowrap}
+.suma{margin-top:14px;font-size:20px;font-weight:700}
+
+.ingles{font-size:13.5px;font-style:italic;color:var(--dim);overflow-wrap:anywhere}
+.ingles.grande{font-size:16px;margin-top:4px}
+.como{display:flex;gap:7px;margin-right:auto;margin-left:4px;color:var(--dim)}
+.como .ic{width:20px;height:20px}
+#activos{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 8px 4px 14px;background:var(--card2);border:1px solid var(--brass);border-radius:99px;cursor:pointer}
+.chip .ui{width:16px;height:16px}
+.panel-cuerpo h3{font:700 19px "Alegreya SC",Georgia,serif;color:var(--brass);margin:18px 0 10px}
+.vias{list-style:none;display:grid;gap:8px}
+.vias li{display:flex;gap:12px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.vias .ic{width:26px;height:26px;color:var(--brass);margin-top:2px}
+.vias li.no{opacity:.65}
+.vias li.no .ic{color:var(--dim)}
+.aclara{font-size:13px;color:var(--dim);margin-top:8px}
+.desc h4{font-size:16px;margin:14px 0 6px}
+#faltan{font-size:13px}
+
+.barra-movil,#velo{display:none}
+
+@media (max-width:1199px){
+  .app.con-panel{grid-template-columns:var(--lado-w) minmax(0,1fr)}
+  #panel{position:fixed;right:0;z-index:12;width:min(var(--panel-w),100vw)}
+  #velo:not([hidden]){display:block;position:fixed;inset:0;z-index:10;background:#000a}
+}
+@media (max-width:819px){
+  .barra-movil{display:flex;justify-content:space-between;align-items:center;gap:8px;position:sticky;top:0;z-index:5;padding:8px 12px;background:var(--lado);border-bottom:1px solid var(--line)}
+  .marca-chica{font:700 19px "Alegreya SC",Georgia,serif;color:var(--brass)}
+  .app,.app.con-panel{display:block}
+  #lateral{position:fixed;left:0;top:0;z-index:12;width:min(var(--lado-w),92vw);visibility:hidden;transform:translateX(-100%);transition:transform .2s,visibility .2s}
+  #lateral.abierta{visibility:visible;transform:none}
+  .cerrar-lateral{display:inline-flex!important;min-width:44px;padding:0}
+  main{padding:16px 12px 40px}
+  .clases{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+  .clase{scroll-snap-align:start}
+  html{scroll-padding-top:70px}
+  #panel{width:100vw;border-left:0}
+}
+@media (pointer:coarse){.fila,.chip,.segmento button,.pie .btn,.bolsa .btn,.extra summary{min-height:44px}.bolsa .btn{min-width:44px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .card:hover{transform:none}
+}
+.pie .precio{white-space:nowrap}
+.mochila-fija{flex-wrap:wrap}
+.mochila-fija span{white-space:nowrap}
+.pie .btn{margin-left:auto}

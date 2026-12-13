@@ -1,0 +1,2 @@
+window.EXTRAS = [];
+window.AJUSTES = {};
