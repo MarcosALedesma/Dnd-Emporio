@@ -1,0 +1,27 @@
+window.ITEMS=window.ITEMS||[];
+ITEMS.push(
+{"e":"2014","n":"Amuleto llave","en":"Keycharm","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":281,"d":"","p":50,"pm":100,"a":{"cls":[],"txt":"una criatura con la marca de la protección"}},
+{"e":"2014","n":"Armadura viva","en":"Living Armor","r":"muyraro","c":"armadura","i":"armadura","t":"Armadura (cualquiera)","f":"ERLW","pg":281,"d":"","p":5001,"pm":50000,"a":{"cls":[],"txt":""},"u":["barbaro","bardo","brujo","clerigo","druida","explorador","guerrero","paladin","picaro","artifice"]},
+{"e":"2014","n":"Brazo propulsor arcano","en":"Arcane Propulsion Arm","r":"muyraro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":281,"d":"","p":5001,"pm":50000,"a":{"cls":[],"txt":"una criatura a la que le falte una mano o un brazo"}},
+{"e":"2014","n":"Canalizador de madera imbuido","en":"Imbued Wood Focus","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":281,"d":"","p":50,"pm":100,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Cieno de Kyrzin","en":"Kyrzin's Ooze","r":"muyraro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":281,"d":"","p":5001,"pm":50000,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Corona contempladora de Belashyrra","en":"Belashyrra's Beholder Crown","r":"legendario","c":"maravilloso","i":"yelmo","t":"Objeto maravilloso","f":"ERLW","pg":282,"d":"","p":50001,"pm":null,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Cristal de conjuros","en":"Spellshard","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":282,"d":"","p":50,"pm":100},
+{"e":"2014","n":"Docente","en":"Docent","r":"raro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":282,"d":"","p":501,"pm":5000,"a":{"cls":[],"txt":"un forjado"}},
+{"e":"2014","n":"Ficha de pluma","en":"Feather Token","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":282,"d":"","p":50,"pm":100},
+{"e":"2014","n":"Filo manual","en":"Hand Blade","r":"comun","c":"arma","i":"arma","t":"Arma (cualquier arma cuerpo a cuerpo de una mano)","f":"ERLW","pg":282,"d":"","p":50,"pm":100,"a":{"cls":[],"txt":"un forjado"},"u":["barbaro","bardo","brujo","clerigo","druida","explorador","guerrero","hechicero","mago","monje","paladin","picaro","artifice"]},
+{"e":"2014","n":"Funda para varitas","en":"Wand Sheath","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":283,"d":"","p":50,"pm":100,"a":{"cls":[],"txt":"un forjado"}},
+{"e":"2014","n":"Gafas de hallador","en":"Finder's Goggles","r":"pococomun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":283,"d":"","p":101,"pm":500,"a":{"cls":[],"txt":"una criatura con la marca del hallazgo"}},
+{"e":"2014","n":"Guantes vivos","en":"Living Gloves","r":"pococomun","c":"maravilloso","i":"guantes","t":"Objeto maravilloso","f":"ERLW","pg":283,"d":"","p":101,"pm":500,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Gusanoído","en":"Earworm","r":"pococomun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":283,"d":"","p":101,"pm":500,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Hilo cambiante","en":"Shiftweave","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":283,"d":"","p":50,"pm":100},
+{"e":"2014","n":"Hilo ilusorio","en":"Glamerweave","r":"pococomun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":283,"d":"","p":101,"pm":500},
+{"e":"2014","n":"Látigo tentacular de Dyrrn","en":"Dyrrn's Tentacle Whip","r":"muyraro","c":"arma","i":"arma","t":"Arma (látigo)","f":"ERLW","pg":283,"d":"","p":5001,"pm":50000,"a":{"cls":[],"txt":""},"u":["barbaro","explorador","guerrero","paladin"]},
+{"e":"2014","n":"Linterna siempre brillante","en":"Everbright Lantern","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":284,"d":"","p":50,"pm":100},
+{"e":"2014","n":"Orbe de escudo","en":"Orb of Shielding","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":284,"d":"","p":50,"pm":100,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Piedra limpiadora","en":"Cleansing Stone","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":284,"d":"","p":50,"pm":100},
+{"e":"2014","n":"Piedra parlante","en":"Speaking Stone","r":"muyraro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":284,"d":"","p":5001,"pm":50000},
+{"e":"2014","n":"Pluma del escriba","en":"Scribe's Pen","r":"comun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":284,"d":"","p":50,"pm":100,"a":{"cls":[],"txt":"una criatura con la marca de la escritura"}},
+{"e":"2014","n":"Pulmones de ventilación","en":"Ventilating Lungs","r":"raro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":284,"d":"","p":501,"pm":5000,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Rueda de viento y agua","en":"Wheel of Wind and Water","r":"pococomun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"ERLW","pg":285,"d":"","p":101,"pm":500}
+);

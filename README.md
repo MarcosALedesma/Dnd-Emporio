@@ -6,8 +6,10 @@
 3. En un par de minutos queda en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/`.
 
 ## Archivos
-- `index.html`, `estilos.css`, `app.js`: la web.
-- `datos.js`: los objetos. `iconos.js`: los iconos SVG.
+- `index.html`, `estilos.css`: la web.
+- `js/`: el código, dividido en `base.js`, `reglas.js`, `lista.js`, `panel.js`, `mochila.js` y `main.js`.
+- `datos/`: un archivo por libro (`phb14.js`, `dmg14.js`, `xge.js`, `tce.js`...). Para agregar un libro nuevo se crea su archivo y se suma al `index.html`.
+- `iconos.js`: los iconos SVG.
 - `libros.js`: libros del filtro.
 - `extras.js`: tus items y ajustes.
 
@@ -56,3 +58,7 @@ window.AJUSTES = {
 - Objetos (reglas 2014): SRD 5.1, Wizards of the Coast LLC, CC BY 4.0 (vía 5e-bits/5e-database).
 - Español: traducción oficial del SRD, tomada de github.com/CarlosEmerito/latabernadeeme (CC BY 4.0). Los nombres de equipo se cruzaron a mano.
 - Iconos: game-icons.net (Lorc, Delapouite, Carl Olsen, Willdabeast y otros), CC BY 3.0.
+
+## Objetos de la Guía del Dungeon Master
+
+Los objetos que no vienen en el SRD tienen solo datos de índice (nombre, tipo, rareza, sintonización, clases y página del libro), sin el texto del manual. Lo mismo vale para Xanathar, Tasha, Fizban, Bigby, el Libro de las Muchas Cosas, Eberron, Wildemount, Theros, Ravnica, Strixhaven y Van Richten. Los nombres de los libros que solo existen en inglés están traducidos por mí. Del Manual del Jugador se sumaron juegos, comida, alojamiento y mercancías. No subas los PDF de los libros al repositorio: `.gitignore` ya los excluye.

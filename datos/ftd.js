@@ -1,0 +1,20 @@
+window.ITEMS=window.ITEMS||[];
+ITEMS.push(
+{"e":"2014","n":"Adorno escamoso","en":"Scaled Ornament","r":"varia","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"FTD","pg":26,"d":"","p":null,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Aniquilador de topacio","en":"Topaz Annihilator","r":"legendario","c":"arma","i":"arma","t":"Arma (arma de fuego)","f":"FTD","pg":22,"d":"","p":50001,"pm":null,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Arco de ala de dragón","en":"Dragon-Wing Bow","r":"raro","c":"arma","i":"arma","t":"Arma (cualquier arco)","f":"FTD","pg":22,"d":"","p":501,"pm":5000,"a":{"cls":[],"txt":"»"},"u":["barbaro","bardo","brujo","clerigo","explorador","guerrero","monje","paladin","picaro","artifice"]},
+{"e":"2014","n":"Arma de la ira del dragón","en":"Dragon's Wrath Weapon","r":"varia","c":"arma","i":"arma","t":"Arma (cualquiera)","f":"FTD","pg":26,"d":"","p":null,"a":{"cls":[],"txt":""},"u":["barbaro","bardo","brujo","clerigo","druida","explorador","guerrero","hechicero","mago","monje","paladin","picaro","artifice"]},
+{"e":"2014","n":"Broquel de zafiro","en":"Sapphire Buckler","r":"muyraro","c":"armadura","i":"armadura","t":"Armadura (escudo)","f":"FTD","pg":22,"d":"","p":5001,"pm":50000,"a":{"cls":[],"txt":""},"u":["barbaro","clerigo","druida","explorador","guerrero","paladin","artifice"]},
+{"e":"2014","n":"Bufanda de platino","en":"Platinum Scarf","r":"legendario","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"FTD","pg":23,"d":"","p":50001,"pm":null,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Canalizador tocado por dragones","en":"Dragon-Touched Focus","r":"varia","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"FTD","pg":26,"d":"","p":null,"a":{"cls":["conjurador"],"txt":""}},
+{"e":"2014","n":"Cinturón de cuero de dragón","en":"Dragonhide Belt","r":"varia","c":"maravilloso","i":"cinturon","t":"Objeto maravilloso","f":"FTD","pg":23,"d":"","p":null},
+{"e":"2014","n":"Espada de cristal","en":"Crystal Blade","r":"raro","c":"arma","i":"arma","t":"Arma (cualquier espada)","f":"FTD","pg":23,"d":"","p":501,"pm":5000,"a":{"cls":[],"txt":""},"u":["barbaro","bardo","druida","explorador","guerrero","monje","paladin","picaro"]},
+{"e":"2014","n":"Estatuilla de poder maravilloso de canario de oro","en":"Gold Canary Figurine of Wondrous Power","r":"legendario","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"FTD","pg":23,"d":"","p":50001,"pm":null},
+{"e":"2014","n":"Gema de urdimbre de rubí","en":"Ruby Weave Gem","r":"legendario","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"FTD","pg":24,"d":"","p":50001,"pm":null,"a":{"cls":["conjurador"],"txt":""}},
+{"e":"2014","n":"Imán de amatista","en":"Amethyst Lodestone","r":"muyraro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"FTD","pg":24,"d":"","p":5001,"pm":50000,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Lanza de dragón","en":"Dragonlance","r":"legendario","c":"arma","i":"arma","t":"Arma (lanza de caballería o pica)","f":"FTD","pg":24,"d":"","p":50001,"pm":null,"a":{"cls":[],"txt":""},"u":["barbaro","bardo","brujo","clerigo","druida","explorador","guerrero","monje","paladin","picaro","artifice"]},
+{"e":"2014","n":"Mangual de Tiamat","en":"Flail of Tiamat","r":"legendario","c":"arma","i":"arma","t":"Arma (mangual)","f":"FTD","pg":24,"d":"","p":50001,"pm":null,"a":{"cls":[],"txt":""},"u":["barbaro","explorador","guerrero","paladin"]},
+{"e":"2014","n":"Pluma de esmeralda","en":"Emerald Pen","r":"pococomun","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"FTD","pg":24,"d":"","p":101,"pm":500},
+{"e":"2014","n":"Poción de majestad del dragón","en":"Potion of Dragon's Majesty","r":"legendario","c":"pocion","i":"pocion","t":"Poción","f":"FTD","pg":24,"d":"","p":50001,"pm":null},
+{"e":"2014","n":"Recipiente del dragón","en":"Dragon Vessel","r":"varia","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"FTD","pg":27,"d":"","p":null,"a":{"cls":[],"txt":""}}
+);

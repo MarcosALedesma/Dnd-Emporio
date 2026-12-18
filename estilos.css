@@ -121,6 +121,7 @@ main:focus{outline:none}
 .desc table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;overflow-wrap:normal}
 .desc th,.desc td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
 .desc th{background:var(--card)}
+.desc td:last-child:not(:first-child){min-width:200px}
 .panel-pie{padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:8px}
 .bolsa{list-style:none;margin-top:12px}
 .bolsa li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}

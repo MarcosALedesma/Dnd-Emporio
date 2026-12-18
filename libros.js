@@ -12,6 +12,5 @@ window.LIBROS = {
   GGR: "Guildmasters' Guide to Ravnica",
   SCC: 'Strixhaven: A Curriculum of Chaos',
   VRGR: "Van Richten's Guide to Ravenloft",
-  SCAG: "Sword Coast Adventurer's Guide",
   CASERO: 'Casero'
 };

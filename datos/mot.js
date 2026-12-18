@@ -1,0 +1,16 @@
+window.ITEMS=window.ITEMS||[];
+ITEMS.push(
+{"e":"2014","n":"Akmon, Martillo de Purphoros","en":"Akmon, Hammer of Purphoros","r":"artefacto","c":"arma","i":"arma","t":"Arma (martillo de guerra)","f":"MOT","pg":198,"d":"","p":null,"a":{"cls":[],"txt":""},"u":["barbaro","explorador","guerrero","paladin"]},
+{"e":"2014","n":"Balas de honda de Altemone","en":"Sling Bullets of Althemone","r":"muyraro","c":"arma","i":"arma","t":"Arma (bala de honda)","f":"MOT","pg":198,"d":"","p":5001,"pm":50000,"u":["barbaro","bardo","brujo","clerigo","druida","explorador","guerrero","hechicero","mago","monje","paladin","picaro","artifice"]},
+{"e":"2014","n":"Carro volador","en":"Flying Chariot","r":"raro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"MOT","pg":196,"d":"","p":501,"pm":5000},
+{"e":"2014","n":"Dekella, Bidente de Thassa","en":"Dekella, Bident of Thassa","r":"artefacto","c":"arma","i":"arma","t":"Arma (tridente)","f":"MOT","pg":199,"d":"","p":null,"a":{"cls":[],"txt":""},"u":["barbaro","explorador","guerrero","paladin"]},
+{"e":"2014","n":"Ephixis, Arco de Nylea","en":"Ephixis, Bow of Nylea","r":"artefacto","c":"arma","i":"arma","t":"Arma (arco corto)","f":"MOT","pg":200,"d":"","p":null,"a":{"cls":[],"txt":""},"u":["barbaro","bardo","brujo","clerigo","explorador","guerrero","monje","paladin","picaro","artifice"]},
+{"e":"2014","n":"Honda de dos pájaros","en":"Two-Birds Sling","r":"raro","c":"arma","i":"arma","t":"Arma (honda)","f":"MOT","pg":198,"d":"","p":501,"pm":5000,"u":["barbaro","bardo","brujo","clerigo","druida","explorador","guerrero","hechicero","mago","monje","paladin","picaro","artifice"]},
+{"e":"2014","n":"Khrusor, Lanza de Heliod","en":"Khrusor, Spear of Heliod","r":"artefacto","c":"arma","i":"arma","t":"Arma (lanza)","f":"MOT","pg":200,"d":"","p":null,"a":{"cls":[],"txt":""},"u":["barbaro","bardo","brujo","clerigo","druida","explorador","guerrero","monje","paladin","picaro","artifice"]},
+{"e":"2014","n":"Lira del canto de sirena","en":"Siren Song Lyre","r":"raro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"MOT","pg":198,"d":"","p":501,"pm":5000,"a":{"cls":[],"txt":""}},
+{"e":"2014","n":"Mastix, Látigo de Erebos","en":"Mastix, Whip of Erebos","r":"artefacto","c":"arma","i":"arma","t":"Arma (látigo)","f":"MOT","pg":201,"d":"","p":null,"a":{"cls":[],"txt":""},"u":["barbaro","explorador","guerrero","paladin"]},
+{"e":"2014","n":"Piel de bronce fundido","en":"Molten Bronze Skin","r":"raro","c":"armadura","i":"armadura","t":"Armadura (coraza, semiplacas o placas)","f":"MOT","pg":197,"d":"","p":501,"pm":5000,"a":{"cls":[],"txt":""},"u":["barbaro","bardo","brujo","clerigo","druida","explorador","guerrero","paladin","picaro","artifice"]},
+{"e":"2014","n":"Píxide del pandemónium","en":"Pyxis of Pandemonium","r":"legendario","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"MOT","pg":197,"d":"","p":50001,"pm":null},
+{"e":"2014","n":"Poción de forma acuosa","en":"Potion of Aqueous Form","r":"raro","c":"pocion","i":"pocion","t":"Poción","f":"MOT","pg":197,"d":"","p":501,"pm":5000},
+{"e":"2014","n":"Yelmo de los dioses","en":"Helm of the Gods","r":"raro","c":"maravilloso","i":"maravilloso","t":"Objeto maravilloso","f":"MOT","pg":196,"d":"","p":501,"pm":5000,"a":{"cls":[],"txt":""}}
+);
