@@ -50,11 +50,11 @@ select{background-color:var(--card);color:var(--ink)}
 .fila[aria-pressed=true]{background:var(--card2);border-color:var(--brass);font-weight:700}
 .por-clase{margin-top:14px}
 .por-clase h3{font-size:14px;color:var(--dim);margin-bottom:8px}
-.clases{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
-.clase{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px 5px;background:var(--card);border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:13px;transition:border-color .15s,transform .1s}
+.clases{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}
+.clase{flex:1 0 84px;min-width:84px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px 8px;height:clamp(112px,9vw,150px);background:var(--card);border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:13px;transition:border-color .15s,transform .1s}
 .clase:hover{border-color:var(--brass)}
 .clase:active{transform:scale(.96)}
-.clase .ic{width:28px;height:28px;color:var(--brass)}
+.clase .ic{flex:1 1 0;min-height:0;width:100%;height:auto;color:var(--brass);margin-bottom:2px}
 .clase .n{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
 .clase[aria-pressed=true]{background:var(--brass);border-color:var(--brass);color:var(--sobre-brass);font-weight:700}
 .clase[aria-pressed=true] :is(.ic,.n){color:var(--sobre-brass)}
@@ -115,7 +115,7 @@ main:focus{outline:none}
 .datos dd{font-weight:500}
 .quien{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .quien span{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 8px;background:var(--card);border:1px solid var(--line);border-radius:8px}
-.quien .ic{width:22px;height:22px;color:var(--brass)}
+.quien .ic{width:30px;height:30px;color:var(--brass)}
 .desc p{margin-bottom:12px;max-width:65ch}
 .desc .tabla{overflow-x:auto;margin-bottom:14px}
 .desc table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;overflow-wrap:normal}
@@ -162,8 +162,9 @@ main:focus{outline:none}
   #lateral.abierta{visibility:visible;transform:none}
   .cerrar-lateral{display:inline-flex!important;min-width:44px;padding:0}
   main{padding:16px 12px 40px}
-  .clases{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
-  .clase{scroll-snap-align:start}
+  .clases{gap:6px}
+  .clase{flex-basis:84px;padding:10px 2px 6px;font-size:12px}
+  .clase{height:clamp(104px,26vw,130px)}
   html{scroll-padding-top:70px}
   #panel{width:100vw;border-left:0}
 }
